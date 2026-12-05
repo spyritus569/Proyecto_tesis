@@ -1,0 +1,20 @@
+asesor:
+  nombre: "Pendiente"
+  correo_institucional: ""
+  especialidad: []
+  estado: "por contactar"
+
+jurado:
+  presidente: { nombre: "", confirmado: false }
+  miembro_1: { nombre: "", confirmado: false }
+  miembro_2: { nombre: "", confirmado: false }
+
+docentes_potenciales:
+  - nombre: ""
+    area: ""
+    evidencia: ""
+    motivo: ""
+    contacto: ""
+    fecha_contacto: ""
+    resultado: ""
+    estado: "por investigar"

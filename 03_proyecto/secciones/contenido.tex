@@ -1,0 +1,154 @@
+% Archivo principal de redacción del perfil.
+% Compila de forma autónoma sin portada y también puede ser incluido por main.tex.
+\newif\ifcontenidoAutonomo
+\ifdefined\contenidoIncluido
+  \contenidoAutonomofalse
+  \def\cerrarContenido{}
+\else
+  \contenidoAutonomotrue
+\documentclass[12pt]{article}
+\usepackage[spanish,shorthands=off]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{csquotes}
+\newcommand{\parencite}[1]{\textup{(cita)}}
+\begin{document}
+  \def\cerrarContenido{\end{document}}
+\fi
+
+\section{Resumen del proyecto}
+
+La revisión documental de Estudios Básicos exige contrastar archivos, códigos, versiones, fechas, referencias e índices antes de presentar un expediente técnico. Una omisión puede originar subsanación, reenvío y retrabajo documental. El estudio evaluará un sistema híbrido con tres modalidades. La revisión manual no utilizará asistencia. La segunda modalidad ejecutará reglas comunes sobre las seis especialidades definidas por el esquema documental interno autorizado. La tercera añadirá recuperación aumentada y un modelo de lenguaje local para el Estudio de Demanda y el Proyecto de Demolición. Participarán dieciocho expedientes autorizados y dos revisores especialistas aplicarán las tres modalidades en órdenes contrabalanceados. El resultado principal será el tiempo humano neto de revisión por expediente. Se registrarán por separado los tiempos de reglas, recuperación e inferencia. La calidad profunda se medirá mediante precisión, exhaustividad, F1, falsos positivos, aceptación experta y trazabilidad frente a una verdad de referencia elaborada por dos especialistas independientes. El sistema no aprobará expedientes ni sustituirá la decisión profesional.
+
+\section{Palabras clave}
+
+Revisión documental, estudios básicos, recuperación aumentada, reglas deterministas, trazabilidad.
+
+\section{Justificación}
+
+La revisión documental de Estudios Básicos requiere comprobar presencia de archivos, nomenclatura, códigos, fechas, versiones, índices y referencias cruzadas. El procedimiento demanda búsqueda repetida dentro de documentos heterogéneos. Cuando una inconsistencia no se detecta antes de la presentación, puede producir corrección, reenvío y una nueva revisión. La investigación medirá el tiempo de revisión y la calidad de hallazgos documentales. No atribuirá al sistema una reducción directa del plazo total del proyecto.
+
+La problemática posee relevancia regional en obras públicas de Puno. Estudios e informes de control han documentado inconsistencias, observaciones no subsanadas y ausencia de componentes técnicos que pueden generar retrabajo o retrasos \parencite{enriquez2021,contraloriaMoho2025}. Estas evidencias no describen por sí solas a la consultora participante. Tres expedientes adicionales, distintos de la muestra experimental, registrarán tiempo manual, hallazgos y tipos de omisión bajo el protocolo aprobado. Ese diagnóstico describirá la línea base del caso sin incorporarse a las pruebas inferenciales.
+
+El alcance se concentra en Estudios Básicos para conservar reglas auditables y datos disponibles. La clasificación documental interna autorizada identificará expresamente las seis especialidades al congelar la muestra. Todas recibirán reglas comunes de presencia, nomenclatura, código, fecha, versión, índice y referencias documentales. La recuperación aumentada se limitará al Estudio de Demanda y al Proyecto de Demolición. Los planos solo aportarán texto estructurado utilizable, como cajetines, listados y cuadros. No se empleará OCR, interpretación de imágenes, lectura técnica de planos complejos ni análisis profundo de archivos de topografía o mecánica de suelos.
+
+\section{Antecedentes}
+
+Lewis y sus coautores parten de que los modelos de lenguaje preentrenados almacenan el conocimiento en sus parámetros, pero no pueden ampliarlo ni revisarlo con facilidad, no indican la procedencia de sus respuestas y pueden producir alucinaciones \parencite{lewis2020}. En su artículo “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks” proponen combinar un generador secuencia a secuencia con un recuperador neuronal que consulta un índice vectorial de 21 millones de fragmentos de 100 palabras de Wikipedia. Evaluaron preguntas abiertas, respuesta abstractiva, generación de preguntas y verificación de afirmaciones. En Natural Questions la variante por secuencia alcanzó 44.5 de coincidencia exacta, frente a 41.5 de DPR y 36.6 de T5-11B con preentrenamiento adicional, y en 452 pares de preguntas comparados por evaluadores humanos las generaciones de RAG se consideraron más factuales que las de BART en 42.7 por ciento de los casos, frente a 7.1 por ciento a favor de BART. Los autores precisan que el índice y el codificador de documentos permanecen fijos durante el entrenamiento y que la fuente es una sola, Wikipedia. Este antecedente sustenta que recuperar fragmentos como evidencia y condicionar la generación a ellos aporta procedencia y reduce la dependencia del conocimiento almacenado en el modelo; el presente estudio lo aplica a documentos técnicos locales y no traslada sus cifras.
+
+Sun, Luo y Li abordan la verificación de cumplimiento basada en texto, que consiste en comprobar si los procesos de una organización cumplen leyes, regulaciones y estándares \parencite{sun2025}. Señalan que los métodos basados en lógica son precisos pero poco flexibles, mientras que los basados en incrustaciones semánticas generalizan mejor pero pueden perder información estructurada y coherencia lógica. En su artículo “A Compliance Checking Framework Based on Retrieval Augmented Generation” proponen un marco de tres capas, una estática con conocimiento factual, una dinámica con información regulatoria y de procesos de negocio, y una computacional que recupera conocimiento y guía el razonamiento del modelo de lenguaje; la información regulatoria se representa con un grafo de eventos. Lo evaluaron en cuatro conjuntos de datos (EU2UK, GDPR-13, CONTRACT y CSSCD, este último en chino) frente a siete líneas base, con el coeficiente de correlación de Matthews como métrica. Informan que su marco superó a todas las líneas base en los cuatro conjuntos, con una ventaja de 0.048 sobre el segundo método en EU2UK, y reconocen como limitación que los umbrales de recuperación pueden quedar desactualizados cuando cambia el conocimiento de las capas. Este antecedente respalda combinar recuperación de evidencia con razonamiento estructurado en la comprobación de cumplimiento; el presente proyecto lo simplifica con reglas deterministas versionadas y lo evalúa en la revisión documental de expedientes.
+
+Lee, Ji y Ostwald realizaron una revisión sistemática y semántica de 88 estudios publicados entre 2020 y mediados de 2025 sobre comprobación automática de cumplimiento en el ciclo de vida de las edificaciones \parencite{lee2026}. En su artículo “Automated compliance checking across the building lifecycle” clasificaron las investigaciones según la estrategia computacional y la etapa del ciclo de vida, y distinguieron la interpretación de requisitos, la comprobación de modelos y los sistemas integrados. Encontraron que el campo evolucionó desde reglas y ontologías hacia flujos híbridos que combinan representaciones estructuradas con aprendizaje automático y modelos de lenguaje, y recomiendan conservar vínculos trazables entre el texto fuente, la regla ejecutable, el dato evaluado y la salida, además de revisión humana en la transformación del texto en regla. La mayoría de los estudios revisados trabaja con modelos BIM, IFC y reglamentos de construcción, por lo que la revisión no prueba resultados sobre expedientes técnicos peruanos. Este antecedente sustenta la arquitectura en etapas, preparación de datos, ejecución de reglas, reporte de hallazgos y retroalimentación humana, que adopta el presente estudio.
+
+Zhang y sus coautores analizaron cómo se representan las reglas en seis reglamentos de edificios de salud para identificar qué capacidades necesita una regla ejecutable \parencite{zhang2023}. En su artículo “Capabilities of rule representations for automated compliance checking in healthcare buildings” aplicaron un análisis inductivo y propusieron una lista de comprobación de dieciocho capacidades, dieciséis consideradas esenciales y dos deseables. Su conclusión es que una regla ejecutable debe describir más que una condición final, pues requiere datos de entrada, relaciones entre ellos, condiciones de aplicabilidad y una forma de expresar el resultado de la comprobación. Los autores advierten que la lista puede requerir revisión de expertos y refinamiento en otros dominios, y que proviene de regulación sanitaria. Este antecedente fundamenta que cada regla del presente estudio se especifique con fuente, versión, datos requeridos, aplicabilidad, resultado esperado y evidencia antes de programarse.
+
+Beach y sus coautores diseñaron y validaron un ecosistema de servicios de comprobación digital con interfaces abiertas, que separa el servicio de documentos, el motor de reglas, el servicio de resultados y la intervención humana \parencite{beach2024}. En su artículo “Digital approaches to construction compliance checking” contrastaron el demostrador con una revisión manual de un edificio de prueba y consultaron a participantes del sector de la construcción del Reino Unido. Entre sus requisitos explícitos está conservar una pista de auditoría que vincule cada decisión con la cláusula aplicada, el servicio que la ejecutó y la forma en que se localizó el dato. La validación mostró que una arquitectura distribuida puede ejecutar comprobaciones y mantener resultados rastreables, y los autores señalan que la estandarización de datos, la consistencia entre servicios y el acceso diferenciado a los resultados son condiciones para su adopción. El demostrador opera sobre regulación y modelos británicos, por lo que no justifica replicar su ecosistema completo. Este antecedente sustenta el registro de regla, archivo, ubicación, resultado y decisión humana que exige el presente proyecto.
+
+Iwaszenko, Czaja y Kozłowski describen la implementación de un sistema local de procesamiento documental en una organización de investigación y desarrollo que maneja información sensible \parencite{iwaszenko2026}. En su artículo “NLP system for automation of document workflow in a research and development organization” desarrollaron un flujo con extracción de texto, clasificación, ruteo, procesamiento según el tipo de documento y generación de reportes, y evaluaron doce modelos locales con documentos conocidos y fuera de distribución. El modelo de 70 mil millones de parámetros alcanzó 97.3 por ciento de exactitud en documentos conocidos y 94.3 por ciento en documentos no clasificados previamente, y modelos menores lograron resultados próximos con menos de la mitad del tiempo de procesamiento. Los autores aclaran que los ahorros de tres a seis horas semanales son proyecciones que requieren una comparación en operación frente a una línea base. Su variable principal es la clasificación documental y no la validación de consistencia. Este antecedente respalda el procesamiento local de documentos sensibles y la necesidad de medir el tiempo de revisión frente a una línea base antes de afirmar eficiencia.
+
+Cabrera Chávarri, en su tesis de pregrado de la Universidad Nacional de Cajamarca, automatizó las fases de diseño y documentación del expediente técnico de la Aldea Infantil San Antonio de Cajamarca mediante VDC/BIM, Revit y Dynamo \parencite{cabrera2023}. Modeló las especialidades de arquitectura, estructuras e instalaciones, revisó incompatibilidades de diseño, comparó metrados y analizó las variaciones de costo respecto del expediente tradicional, sobre 1,255 partidas. Identificó ocho incompatibilidades de diseño entre arquitectura, instalaciones eléctricas e instalaciones sanitarias y una diferencia de 2.13 por ciento en el costo directo entre el presupuesto tradicional y el obtenido con VDC/BIM. El objeto de estudio es el modelo BIM, los metrados y las incompatibilidades geométricas, no los archivos, los metadatos ni un proceso de revisión documental. Este antecedente muestra la factibilidad nacional de automatizar verificaciones sobre expedientes técnicos y sustenta acotar la automatización a verificaciones observables que conserven la especialidad y el elemento de origen.
+
+Huamán Tapia y Salinas Piña, en su tesis de pregrado de la Universidad San Ignacio de Loyola, estudiaron la formulación de expedientes técnicos en una unidad ejecutora de la administración pública vinculada a proyectos de siembra y cosecha de agua \parencite{huamanSalinas2022}. Levantaron los procesos actuales y propuestos, aplicaron encuestas, diseñaron una interfaz y simularon el proceso en Arena, con una muestra de 38 códigos únicos de inversión para los expedientes. La simulación estimó que las horas hombre podrían pasar de 2,355 a 1,716 y el tiempo de aprobación de diez a siete meses. Estos resultados provienen de la simulación de una propuesta y no de una medición antes y después de una implementación real. Este antecedente fundamenta el problema de disponibilidad y eficiencia de la información en expedientes técnicos y el registro de horas como indicador, sin trasladar sus porcentajes de ahorro al presente estudio.
+
+Ballena Rodríguez, en su tesis de maestría de la Universidad César Vallejo, analizó los factores determinantes de la calidad del expediente técnico del Programa Nacional de Saneamiento Urbano \parencite{ballena2020}. Empleó análisis documental y regresión logística sobre 113 fichas de evaluación técnica del periodo 2017 a 2019, calificadas por especialistas y sometidas a juicio de tres expertos. Encontró un predominio de los factores técnicos en la calidad de los expedientes, con el plano técnico de saneamiento entre los indicadores técnicos, y la documentación y las certificaciones asociadas en la dimensión de gestión. El estudio no implementa un sistema de validación ni mide automatización. Este antecedente sustenta que los componentes documentales y técnicos de un expediente pueden evaluarse mediante fichas expertas, sin asumir que una regla automatizada equivalga a la calidad integral del expediente.
+
+Enriquez Pacheco, en su tesis de pregrado de la Universidad Andina Néstor Cáceres Velásquez, propone un modelo para evaluar las deficiencias de la gestión de proyectos de obras viales en la etapa de desarrollo de los expedientes técnicos en la región Puno \parencite{enriquez2021}. Respalda la pertinencia regional del problema de las deficiencias en los expedientes técnicos, aunque su alcance es la gestión del proyecto y no la revisión documental asistida por un sistema.
+
+En conjunto, los antecedentes internacionales respaldan por separado la recuperación aumentada (Lewis y coautores; Sun, Luo y Li), la arquitectura de comprobación con reglas y trazabilidad (Lee, Ji y Ostwald; Zhang y coautores; Beach y coautores) y el procesamiento local con comparación frente a una línea base (Iwaszenko, Czaja y Kozłowski), y los nacionales documentan la pertinencia del problema en expedientes técnicos. Entre las fuentes revisadas, ninguna evalúa en una consultora peruana la combinación de reglas deterministas y recuperación aumentada en la revisión documental de Estudios Básicos, medida en tiempo humano y en calidad frente a una verdad de referencia, que es el aporte del presente estudio.
+
+\section{Hipótesis}
+
+El uso de un sistema híbrido de reglas y recuperación aumentada mejora la eficiencia de la revisión documental de Estudios Básicos de expedientes técnicos en el caso de estudio, entendida como una reducción del tiempo humano neto por expediente sin un deterioro de la calidad de los hallazgos profundos superior a 0.05 de F1. La hipótesis general se considerará respaldada si la modalidad híbrida presenta menor tiempo humano neto en las comparaciones por pares de la hipótesis específica HE1 y se confirma la no inferioridad de la hipótesis específica HE3.
+
+HE1 (tiempo humano neto). La hipótesis alternativa sostiene que la modalidad de revisión modifica el tiempo humano neto de revisión documental de Estudios Básicos en el caso de estudio. La hipótesis nula sostiene que no existen diferencias entre revisión manual, revisión asistida solo por reglas y revisión híbrida.
+
+HE2 (revisión profunda). La hipótesis alternativa sostiene que la modalidad híbrida reduce el tiempo humano neto de revisión del Estudio de Demanda y del Proyecto de Demolición respecto de la modalidad solo por reglas. La hipótesis nula sostiene que no existe diferencia en ese tiempo.
+
+HE3 (calidad profunda). La hipótesis alternativa sostiene que el F1 por expediente de la modalidad híbrida no es inferior en más de 0.05 al de la revisión manual ni al de la modalidad solo por reglas. La hipótesis nula sostiene que al menos una diferencia supera ese margen.
+
+\section{Objetivo general}
+
+Evaluar el efecto de un sistema híbrido de reglas y recuperación aumentada en la eficiencia de revisión documental de Estudios Básicos de expedientes técnicos.
+
+\section{Objetivos específicos}
+
+Delimitar las reglas comunes de las seis especialidades definidas por el esquema documental interno autorizado y las reglas profundas para el Estudio de Demanda y el Proyecto de Demolición. Implementar un sistema local con reglas versionadas, recuperación aumentada y evidencia trazable. Construir una verdad de referencia mediante dos revisiones expertas independientes. Comparar las tres modalidades mediante tiempo humano neto, tiempo de máquina, calidad profunda, cobertura de reglas, aceptación experta y trazabilidad.
+
+\section{Metodología}
+
+La investigación será aplicada, cuantitativa, explicativa y evaluativa. Se empleará Ciencia del Diseño para identificar el problema, definir requisitos, construir el sistema y evaluar su utilidad \parencite{hevner2004,peffers2007}. El diseño será experimental intragrupo de medidas repetidas con contrabalanceo de orden \parencite{hernandez2014}. La unidad de análisis será un expediente técnico autorizado que contenga el conjunto documental de Estudios Básicos, un Estudio de Demanda y un Proyecto de Demolición utilizables.
+
+La población estará conformada por los expedientes técnicos autorizados disponibles en la consultora. La muestra será no probabilística e intencional e incluirá dieciocho expedientes elegibles. Cada expediente deberá contener las seis especialidades establecidas por la clasificación interna autorizada, los dos componentes profundos y archivos PDF con texto extraíble o fuentes equivalentes para Demanda y Demolición. Se excluirán escaneos sin capa textual porque el sistema no empleará OCR. Si no se reúne esta cantidad, el estudio se declarará piloto de factibilidad y se limitará a resultados descriptivos. Tres expedientes adicionales, no incluidos en la muestra, conformarán el diagnóstico manual previo. El protocolo, instrumentos, reglas y versión del sistema se congelarán antes de la medición experimental. Si un defecto obliga a modificarlos, el expediente afectado se repetirá con la versión congelada.
+
+La modalidad manual seguirá un protocolo sin asistencia del sistema. La modalidad solo por reglas ejecutará las reglas comunes sobre las seis especialidades. La modalidad híbrida conservará esas reglas y añadirá recuperación de fragmentos, extracción estructurada de datos y contraste de coincidencias entre memoria, anexos, cajetines, listados y cuadros del Estudio de Demanda y del Proyecto de Demolición. Dos revisores especialistas realizarán una sesión de práctica no medida con un expediente externo a la muestra. Tras verificar la elegibilidad, una semilla registrada asignará aleatoriamente los dieciocho expedientes a las seis secuencias posibles, tres por secuencia. El primer revisor atenderá dos, uno, uno, dos, dos y un expediente por secuencia. El segundo atenderá la distribución complementaria. Cada revisor evaluará nueve expedientes y aplicará cada modalidad nueve veces. El orden de sesiones se aleatorizará dentro de cada secuencia y se observará un intervalo mínimo de siete días entre condiciones sobre el mismo expediente. Cada expediente conservará el mismo revisor. El orden y el periodo se registrarán como amenazas de aprendizaje y memoria.
+
+El tiempo humano neto iniciará con la entrega del expediente y el protocolo de la condición correspondiente. Terminará cuando el revisor registre los hallazgos confirmados en la ficha. La ficha registrará inicio, pausa, reanudación y cierre. Las pausas ajenas a la tarea no se incluirán en el tiempo neto. La modalidad asistida incluirá el tiempo de examen, aceptación o rechazo de alertas. Se registrarán además, de manera separada, los tiempos de Demanda y Demolición. El sistema registrará por separado duración de reglas, recuperación e inferencia. El tiempo operativo total se presentará como análisis complementario mediante la suma de tiempo humano y tiempo de máquina.
+
+Dos especialistas distintos de los revisores elaborarán la verdad de referencia para Demanda y Demolición de manera independiente. Sus discrepancias se resolverán por consenso y se reportará kappa \parencite{cohen1960}. La técnica será observación estructurada. Los instrumentos serán una ficha de registro de tiempos, una ficha de reglas, una ficha de verdad de referencia y un registro de trazabilidad. La aceptación experta será la proporción de alertas profundas consideradas correctas y útiles por los especialistas de referencia. La trazabilidad profunda será la proporción de resultados con regla, archivo, localizador, evidencia y decisión humana registrados. Para las seis especialidades comunes se reportarán cobertura de reglas aplicables, ejecución correcta y trazabilidad. Estos indicadores describirán cobertura y operación, no F1 semántico ni validación técnica profunda. La modalidad híbrida añadirá versión del modelo, modelo de incrustaciones, plantilla de instrucción, parámetros y fragmentos recuperados.
+
+El resultado principal será el tiempo humano neto por expediente. Se describirá cada condición con mediana y rango intercuartílico o media y desviación estándar según corresponda. Friedman contrastará las tres modalidades repetidas para el tiempo general y para la suma de los tiempos profundos \parencite{friedman1937}. Las comparaciones manual frente a reglas, reglas frente a híbrida y manual frente a híbrida usarán Wilcoxon con corrección de Holm en cada familia de contrastes \parencite{wilcoxon1945,holm1979}. Se reportarán valores p, intervalos de confianza, W de Kendall para Friedman y correlación biserial de rango para Wilcoxon \parencite{cureton1956}. La calidad profunda se calculará por expediente y modalidad frente a la verdad de referencia con verdaderos positivos, falsos positivos y falsos negativos para obtener precisión, exhaustividad y F1 \parencite{sokolovaLapalme2009}. El F1 manual, por reglas e híbrido se reportará descriptivamente. La no inferioridad del híbrido frente a manual y frente a reglas se confirmará si los límites inferiores de los intervalos bootstrap pareados bilaterales al 97.5 por ciento para cada diferencia F1 híbrido menos comparador son iguales o mayores que menos 0.05 \parencite{efronTibshirani1993}.
+
+\section{Uso de los resultados y contribuciones}
+
+El resultado previsto es un sistema local trazable, una clasificación interna documentada y un protocolo reproducible de revisión documental. La consultora podrá usarlo como apoyo para ejecutar reglas comunes, localizar evidencia y priorizar verificaciones profundas en Demanda y Demolición. El estudio entregará tiempos humanos y de máquina, calidad profunda y condiciones de uso de la recuperación aumentada con reglas deterministas. No afirmará automatización integral ni capacidad de aprobar expedientes.
+
+\section{Impactos esperados}
+
+En ciencia y tecnología, el estudio documentará una arquitectura local que integra reglas, recuperación aumentada, modelo de lenguaje y validación experta con evidencia recuperable. En el plano económico, permitirá estimar diferencias de tiempo humano y de máquina por expediente, sin afirmar ahorro monetario antes de medir costos y volúmenes. En el plano social, la trazabilidad permitirá que el especialista identifique la fuente de cada alerta. En el plano ambiental, el repositorio controlado y la selección de evidencia mínima pueden reducir copias documentales innecesarias. Ningún impacto se declarará como resultado si no es medido.
+
+\section{Recursos necesarios}
+
+La infraestructura comprenderá dieciocho expedientes autorizados, tres expedientes diagnósticos, un entorno controlado, registros de tiempos, fichas de validación y cuatro especialistas. Dos especialistas revisarán las modalidades y dos distintos elaborarán la verdad de referencia. Los cuatro participantes recibirán información del estudio y otorgarán consentimiento antes de su intervención. Los tiempos se identificarán mediante códigos anonimizados, no se usarán para evaluación laboral y la participación podrá retirarse antes de la medición. Los documentos no se emplearán fuera del alcance autorizado. El acceso estará restringido, las copias de trabajo se devolverán o eliminarán al cierre autorizado y la presentación en PILAR incluirá la declaración jurada de autoría, autenticidad y uso ético de inteligencia artificial \parencite{una2025}.
+
+Se utilizará una estación institucional con contenedores Docker, procesador AMD y aproximadamente 48 GB de memoria RAM. También se contará con una computadora portátil Lenovo con procesador Intel Core i7 de decimotercera generación, 16 GB de memoria RAM y almacenamiento NVMe de 1 TB. La pila incluirá Python, FastAPI, PostgreSQL con pgvector, Ollama, Qwen2.5 7B Instruct y el modelo de incrustaciones BGE M3 en ejecución local \parencite{qwen2025,ollama2026,pgvector2026,chen2024}. Se registrarán versión, cuantización, plantilla de instrucción, parámetros, modelo de incrustaciones y configuración de recuperación. La selección de un modelo de siete mil millones de parámetros responde a la capacidad disponible y será evaluada dentro del caso, sin generalizar rendimiento técnico a otros entornos.
+
+\section{Localización del proyecto}
+
+El estudio se desarrollará en un entorno de análisis controlado asociado a una consultora privada de ingeniería ubicada en Puno. La identidad de la entidad, los clientes, los códigos de proyecto y los documentos internos permanecerán restringidos. Los expedientes se identificarán con códigos anonimizados dentro de los instrumentos de evaluación.
+
+\section{Cronograma de actividades}
+
+La preparación administrativa, el inventario y los tres expedientes diagnósticos se realizarán durante el cuarto trimestre de 2026. El desarrollo, la construcción de la verdad de referencia y el congelamiento del protocolo se realizarán durante el primer semestre de 2027. La sesión de práctica, las cincuenta y cuatro sesiones de revisión, los lavados, el análisis, la redacción del borrador y los trámites de presentación se programarán hasta el tercer trimestre de 2027.
+
+\begin{center}
+\small
+\begin{tabular}{p{6.8cm}cccc}
+Actividad & IV 2026 & I 2027 & II 2027 & III 2027 \\
+Autorización, inventario y esquema documental interno & X & & & \\
+Diagnóstico manual de tres expedientes adicionales & X & & & \\
+Protocolo, ética y preparación de infraestructura & X & X & & \\
+Anonimización e implementación local del sistema & & X & X & \\
+Verdad de referencia y congelamiento de reglas & & X & X & \\
+Práctica de revisores y congelamiento de instrumentos & & & X & \\
+Aplicación de tres modalidades y lavados & & & & X \\
+Análisis estadístico e interpretación & & & & X \\
+Redacción, presentación de borrador y trámites & & & & X \\
+\end{tabular}
+\end{center}
+
+\section{Presupuesto}
+
+El presupuesto inicial considera cincuenta y cuatro sesiones de revisión, setenta y dos anotaciones independientes de referencia y una bolsa de consenso. Los tres expedientes diagnósticos y la práctica se realizarán durante la preparación institucional sin añadir una tarifa distinta. La estación de trabajo, la computadora portátil, Docker y el modelo local están disponibles en la consultora, por lo que no se incluyen como alquileres. El servicio de internet cubre doce meses, desde IV 2026 hasta III 2027. El respaldo se realizará en almacenamiento local controlado y no corresponde a consumo de una API externa.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}p{3.2cm}lcrr@{}}
+\multicolumn{5}{c}{BIENES Y SERVICIOS} \\
+Descripción & Unidad & Cantidad & Costo unitario & Costo total \\
+Servicio de internet & mes & 12 & S/ 100.00 & S/ 1,200.00 \\
+Revisión especializada de modalidades & hora & 54 & S/ 50.00 & S/ 2,700.00 \\
+Anotación independiente de referencia & hora & 72 & S/ 50.00 & S/ 3,600.00 \\
+Consenso de verdad de referencia & hora & 18 & S/ 50.00 & S/ 900.00 \\
+Especialista en modelo local y despliegue & mes & 2 & S/ 2,000.00 & S/ 4,000.00 \\
+Desarrollo e integración del sistema & mes & 4 & S/ 2,000.00 & S/ 8,000.00 \\
+Alquiler de proyector multimedia & hora & 10 & S/ 10.00 & S/ 100.00 \\
+Empaste y encuadernación & unidad & 3 & S/ 50.00 & S/ 150.00 \\
+Impresión y fotocopiado & millar & 1 & S/ 85.00 & S/ 85.00 \\
+Respaldo local controlado & unidad & 1 & S/ 350.00 & S/ 350.00 \\
+Imprevistos & unidad & 1 & S/ 500.00 & S/ 500.00 \\
+Libros & unidad & 10 & S/ 150.00 & S/ 1,500.00 \\
+Total & & & & S/ 23,085.00 \\
+\end{tabular}
+\end{center}
+
+\cerrarContenido

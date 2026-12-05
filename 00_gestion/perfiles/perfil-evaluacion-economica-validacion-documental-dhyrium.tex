@@ -1,0 +1,129 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.35cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=authoryear,sorting=nyt]{biblatex}
+\addbibresource{../../01_exploracion-tema/02_antecedentes/referencias-economia-validacion-documental.bib}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\newcommand{\pendiente}[1]{\textit{[Pendiente de confirmación: #1]}}
+
+\title{Evaluación económica de la implementación de un sistema trazable de validación documental para la revisión de expedientes técnicos en una consultora de Puno, 2026}
+\author{Perfil candidato para Ingeniería Económica\\Autor/a: \pendiente{datos administrativos}}
+\date{10 de septiembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fbox{\parbox{0.91\linewidth}{\textbf{Estado: en desarrollo.} Este documento es un perfil de exploración y no un proyecto inscrito ni elegido. La ejecución depende de autorización escrita, muestra documental minimizada y costos agregados autorizados.}}
+\end{center}
+
+\section*{Resumen del perfil}
+La revisión de antecedentes nacionales e internacionales y la calibración con la Escuela Profesional de Ingeniería Económica de la UNA Puno favorecen evaluar económicamente la implementación de una validación documental trazable, antes que afirmar un efecto o una rentabilidad. El estudio propuesto es aplicado, cuantitativo, evaluativo y de caso único. Comparará, en un piloto pareado, el tiempo y los hallazgos de una revisión manual frente a una revisión asistida por reglas deterministas, y estimará los costos de inversión, operación y mantenimiento. Con costos agregados, volumen validado y supuestos explícitos se calcularán beneficio neto, relación beneficio/costo y periodo de recuperación; el VAN y la TIR solo se reportarán si se dispone de una tasa de descuento y un flujo de caja autorizados. No se automatizará la decisión técnica, legal o normativa de aprobar un expediente.
+
+\textbf{Palabras clave:} evaluación económica; validación documental; expedientes técnicos; trazabilidad; costo-beneficio.
+
+\section{Justificación y antecedentes}
+La revisión documental de un componente de expedientes técnicos puede requerir verificaciones repetitivas de presencia, nomenclatura, versión e identificadores. Una inconsistencia detectada tarde puede generar una nueva revisión; sin embargo, esta situación debe medirse en la consultora y no inferirse de estudios externos.
+
+La evidencia nacional es metodológicamente próxima. La digitalización documentaria se ha estudiado en relación con gastos y eficiencia administrativa \parencite{cajusol2024}; la comparación de sistemas documentales ha empleado registros administrativos y pruebas de diferencia \parencite{jara2025}; y un piloto peruano de validación automatizada de PDF/XML mantuvo la revisión humana mientras buscaba reducir tiempos y errores \parencite{bermudez2025}. Para expedientes, la aplicación de Lean Office conectó demora, error, reproceso y evaluación costo-beneficio \parencite{venero2023}; el antecedente de gestión documental de expedientes técnicos aporta cercanía al objeto, aunque no una valoración económica \parencite{alcantara2021}.
+
+En el ámbito internacional, una evaluación comparativa de automatización en construcción separa tiempo, mano de obra, inversión, operación y sensibilidad \parencite{ouda2025}; y la automatización de laboratorio ha combinado desempeño, costo-efectividad y recuperación de inversión \parencite{kim2022}. Ninguna de esas magnitudes se extrapolará al caso de Puno. La revisión de comprobación automática en AEC respalda limitar el sistema a reglas explícitas, trazables y revisables por especialistas \parencite{lee2026}.
+
+La revisión de la colección UNA de Ingeniería Económica no identificó una tesis reciente idéntica sobre automatización de revisión documental. Sí confirmó uso de análisis de eficiencia, inversión y datos cuantitativos; la ficha verificable y sus límites se encuentran en el archivo de antecedentes del 2026-09-10. Esto acredita encaje disciplinar, no sustituye antecedentes directos.
+
+\section{Problema, pregunta y objetivos}
+\textbf{Problema.} La consultora no cuenta todavía con una medición autorizada que permita decidir si una implementación de validación documental trazable compensa sus costos mediante menor tiempo de revisión o retrabajo. El corte agregado disponible solo evidencia 50 artefactos documentales, 2 documentos de contrato y 1 folio; permite preparar un piloto, pero no estimar beneficios anuales observados ni generalizar resultados.
+
+\textbf{Pregunta.} ¿Cuál es la viabilidad económica de implementar un sistema trazable de validación documental para la revisión de un componente de expedientes técnicos de una consultora de Puno durante 2026, bajo escenarios con datos autorizados?
+
+\textbf{Objetivo general.} Evaluar la viabilidad económica de implementar un sistema trazable de validación documental para la revisión de un componente de expedientes técnicos de una consultora de Puno, 2026.
+
+\textbf{Objetivos específicos.}
+\begin{enumerate}[leftmargin=*]
+  \item Delimitar un componente documental, reglas objetivas y un protocolo de datos autorizado.
+  \item Medir, por caso, el tiempo y los hallazgos de la revisión manual y de la revisión asistida.
+  \item Estimar costos agregados de implementación, operación y mantenimiento, así como el costo de revisión y retrabajo documentado.
+  \item Calcular beneficio neto, relación beneficio/costo y periodo de recuperación bajo escenarios de volumen y costo-hora explícitos.
+  \item Analizar la sensibilidad de los indicadores ante los supuestos no observables directamente.
+\end{enumerate}
+
+\textbf{Hipótesis de trabajo.} Bajo los escenarios autorizados, la implementación será económicamente viable si el valor presente de beneficios atribuibles a horas de revisión y retrabajo evitados es superior al costo total de implementación, operación y mantenimiento. Esta hipótesis no afirma que dicha condición ya ocurra.
+
+\section{Metodología propuesta}
+\textbf{Diseño.} Investigación aplicada, cuantitativa, evaluativa y estudio de caso prospectivo. La unidad de análisis será un caso de validación: el conjunto mínimo autorizado de archivos y metadatos de un componente documental y una versión de expediente.
+
+\textbf{Población y muestra.} La población será definida tras autorización. Se prevé una muestra intencional de 20--40 casos autorizados; con una muestra menor se declarará piloto. Cada caso será revisado manualmente y con asistencia del sistema, alternando el orden para reducir aprendizaje y fatiga.
+
+\textbf{Intervención delimitada.} El sistema verificará únicamente 15--30 reglas deterministas y versionadas, como presencia, duplicidad, nomenclatura, formato, versión, código y referencia cruzada. Producirá hallazgos con evidencia de regla y fuente. No decidirá aprobación técnica, cumplimiento normativo, calidad de ingeniería, firma válida ni conclusión legal.
+
+\begin{longtable}{p{0.24\linewidth}p{0.28\linewidth}p{0.38\linewidth}}
+\toprule
+\textbf{Elemento} & \textbf{Indicadores} & \textbf{Fuente y tratamiento}\\
+\midrule
+\endhead
+Efectividad de revisión & Minutos por caso; hallazgos aceptados; falsos positivos y falsos negativos; costo por hallazgo aceptado. & Registro de tiempos y verdad de referencia especialista. Se reportará por regla y caso.\\
+Costo de proceso & Costo-hora agregado; horas de revisión y retrabajo documentado. & Bandas o costos agregados autorizados; nunca salarios ni datos personales.\\
+Inversión y operación & Configuración, formalización de reglas, capacitación, infraestructura, soporte y mantenimiento. & Inventario de recursos con precio, cantidad, periodo y fuente.\\
+Viabilidad & Beneficio neto, B/C, recuperación; VAN y TIR condicionados. & Escenarios conservador, base y favorable, con supuestos trazables.\\
+\bottomrule
+\end{longtable}
+
+Para un periodo $t$, el beneficio se estimará como:
+\[
+B_t = (H_{m,t}-H_{a,t})c_h + (H_{rm,t}-H_{ra,t})c_h,
+\]
+donde $H_m$ y $H_a$ representan horas de revisión manual y asistida; $H_{rm}$ y $H_{ra}$, horas de retrabajo; y $c_h$, el costo-hora agregado. El flujo neto será $F_t=B_t-(C_{o,t}+C_{m,t})$, con inversión inicial $C_i$. Se calcularán $B/C=\frac{\sum B_t/(1+r)^t}{C_i+\sum(C_{o,t}+C_{m,t})/(1+r)^t}$ y, solo con una tasa $r$ validada, $VAN=-C_i+\sum F_t/(1+r)^t$.
+
+Se informarán descriptivos y diferencias pareadas de tiempo; la prueba inferencial se elegirá después de verificar distribución y tamaño muestral. La efectividad técnica no se monetizará por sí sola: solo se valorarán horas y retrabajo documentados.
+
+\section{Restricciones, ética y gestión de datos}
+El acceso será de solo lectura y bajo autorización del dueño del proceso. Se minimizarán campos, seudonimizarán identificadores y usarán bandas de costo; no se copiarán textos de expedientes, contratos, rutas, datos personales ni salarios al repositorio. La evidencia original autorizada permanecerá sin modificación y los derivados serán reproducibles. La decisión final seguirá siendo responsabilidad del especialista.
+
+Si no se confirman muestra, línea base, costos o volumen, el resultado será una evaluación de escenarios de un caso piloto. En tal situación no se reportarán VAN, TIR, ahorro anual observado ni conclusiones generalizables.
+
+\section{Uso de resultados e impactos esperados}
+El resultado será una base transparente para que la consultora decida si continúa, ajusta o descarta una implementación. El aporte tecnológico consiste en reglas y hallazgos trazables; el aporte económico, en un modelo reproducible de costos y beneficios bajo escenarios. Los impactos económicos, sociales y ambientales se describirán como potenciales y condicionados, no como resultados previos a la medición.
+
+\section{Recursos, localización y cronograma}
+\textbf{Localización:} Puno, con entorno controlado de la empresa consultora y solo material autorizado.
+
+\begin{center}
+\begin{tabular}{p{0.55\linewidth}p{0.35\linewidth}}
+\toprule
+\textbf{Recurso} & \textbf{Condición}\\
+\midrule
+Tesista, especialista documental y responsable de datos & Autorización y roles definidos.\\
+Equipo y software existente & Solo si se aprueba su uso para el piloto.\\
+Costos e infraestructura & Bandas agregadas y fuentes verificables.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{p{0.54\linewidth}ccc}
+\toprule
+\textbf{Actividad} & T1 & T2 & T3\\
+\midrule
+Autorización, delimitación y protocolo & X & & \\
+Reglas, muestra y verdad de referencia & X & X & \\
+Piloto pareado y registro de costos & & X & \\
+Escenarios, sensibilidad e informe & & & X\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Presupuesto.} Se elaborará tras obtener cotizaciones o costos agregados autorizados. No se consignan montos estimados sin fuente. Los rubros serán horas de configuración, formalización de reglas, capacitación, infraestructura, operación, mantenimiento y validación especialista.
+
+\printbibliography
+\end{document}

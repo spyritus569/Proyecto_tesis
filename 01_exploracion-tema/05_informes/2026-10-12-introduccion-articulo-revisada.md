@@ -1,0 +1,18 @@
+# Introducción revisada para artículo científico
+
+**Fecha:** 2026-10-12  
+**Estado:** borrador exploratorio para artículo. No anticipa resultados ni viabilidad observada.  
+**Título:** Viabilidad económico-financiera de adoptar un sistema híbrido de inteligencia artificial para la trazabilidad documental en una consultora de Puno
+
+## Introducción
+
+La revisión manual de expedientes técnicos demanda tiempo profesional y deja margen para que una inconsistencia se detecte tarde. Cada búsqueda, contraste y registro de evidencia añade costo al proceso. El problema se vuelve económico cuando el volumen documental crece, el retrabajo se acumula y la trazabilidad de los hallazgos depende de revisiones repetidas.
+
+Un sistema híbrido podría modificar ese proceso. Las reglas determinísticas pueden verificar condiciones objetivas, mientras la inteligencia artificial apoya la extracción y el contraste semántico bajo validación humana. Dzhusupova et al. (2023) relacionaron la detección de errores en planos de ingeniería mediante IA con un análisis costo-beneficio en una empresa EPC. Kuijper (2026) desarrolló trazabilidad entre requisitos contractuales y documentos del contratista con modelos de lenguaje, marcado estructurado, lógica descriptiva y un grafo de conocimiento. O'Connell et al. (2025) mostraron que la evaluación de modelos de texto requiere considerar, junto con su desempeño, la preparación de datos, el alojamiento, la inferencia y el volumen de uso.
+
+Esa literatura no resuelve la decisión de una consultora de Puno. Los resultados financieros del caso EPC no se trasladan a expedientes técnicos peruanos y la tesis de Kuijper no mide una línea base económica manual suficiente para estimar ahorros locales. La evidencia organizacional también aconseja cautela. Brynjolfsson et al. (2025) hallaron efectos heterogéneos de la asistencia generativa según trabajador y tarea. Iwaszenko et al. (2026) plantearon contrastar el gasto de implementación de un sistema documental con sus ahorros operativos proyectados. En el Perú, Bermúdez Tamayo (2025), Jara Cruzado y Jara Cruzado (2025) y Venero Rondón (2023) aportan procedimientos para medir validación documental, eficiencia, tiempo y retrabajo, pero no evalúan la adopción de IA híbrida en expedientes técnicos de una consultora regional.
+
+El contexto local añade una restricción que debe tratarse con precisión. La Encuesta Permanente de Empleo Nacional registró una tasa de empleo informal de 65,3 % en la ciudad de Puno durante el periodo abril de 2025 a marzo de 2026, con relaciones laborales sin sujeción a la legislación nacional, cobertura de protección social o prestaciones asociadas (Instituto Nacional de Estadística e Informática [INEI], 2026). La cifra describe la ciudad, no a una empresa determinada. No prueba que la consultora emplee personal informal ni que sus revisores carezcan de planilla o seguro. Aun así, obliga a distinguir el costo de caja observado de un costo laboral formalmente aplicable cuando se comparen alternativas tecnológicas.
+
+La pregunta central es bajo qué condiciones de volumen documental, desempeño técnico, supervisión humana y costo laboral resulta económicamente viable adoptar un sistema híbrido de IA para la trazabilidad documental en una consultora de Puno. Este estudio evalúa esa viabilidad mediante la comparación pareada entre revisión manual y revisión asistida, junto con flujos incrementales de implementación, operación y mantenimiento construidos con información agregada y autorizada. El aporte esperado es un criterio de decisión reproducible. No presupone ahorro ni sustituye la validación experta.
+

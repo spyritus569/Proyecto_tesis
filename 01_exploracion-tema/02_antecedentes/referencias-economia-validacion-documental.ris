@@ -1,0 +1,203 @@
+TY  - JOUR
+AU  - Dzhusupova, Rimma
+AU  - Banotra, Richa
+AU  - Bosch, Jan
+AU  - Holmstrom Olsson, Helena
+PY  - 2023
+TI  - Using artificial intelligence to find design errors in the engineering drawings
+JO  - Journal of Software: Evolution and Process
+VL  - 35
+IS  - 12
+SP  - e2543
+DO  - 10.1002/smr.2543
+UR  - https://doi.org/10.1002/smr.2543
+N1  - Antecedente internacional directo: caso EPC de IA para control de calidad de planos con análisis costo-beneficio. No transferir sus resultados financieros al caso de Puno.
+ER  - 
+
+TY  - THES
+AU  - Kuijper, Timon
+PY  - 2026
+TI  - AI-assisted requirement traceability in Systems Engineering: Automating relationships between contractual process requirements and contractor documents
+PB  - Delft University of Technology
+M3  - Master's thesis
+UR  - https://repository.tudelft.nl/
+L1  - literatura/pdf/TKuijper_CME_MSc_thesis_report_PublicVersion.pdf
+N1  - Antecedente técnico directo: LLM, marcado RASE, lógica descriptiva y grafo de conocimiento. No contiene una línea base económica manual suficiente para estimar ahorro local.
+ER  - 
+
+TY  - JOUR
+AU  - Iwaszenko, Sebastian
+AU  - Czaja, Slawomir
+AU  - Kozlowski, Artur
+PY  - 2026
+TI  - NLP System for Automation of Document Workflow in a Research and Development Organization: A Case Study
+JO  - Applied Sciences
+VL  - 16
+IS  - 9
+SP  - 4562
+DO  - 10.3390/app16094562
+UR  - https://doi.org/10.3390/app16094562
+N1  - Caso de flujo documental con arquitectura local y validación humana; plantea contrastar gasto de implementación con ahorros operativos proyectados.
+ER  - 
+
+TY  - JOUR
+AU  - O'Connell, Eoin
+AU  - Duffy, William
+AU  - McCarroll, Niall
+AU  - Sloan, Katie
+AU  - Curran, Kevin
+AU  - McNamee, Eugene
+AU  - Clist, Angela
+AU  - Brammer, Andrew
+PY  - 2025
+TI  - Cost-benefit analysis of deploying shallow, deep learning and generative models for legal text classification
+JO  - Artificial Intelligence and Law
+DO  - 10.1007/s10506-025-09484-4
+UR  - https://doi.org/10.1007/s10506-025-09484-4
+N1  - Fundamenta incluir anotación, entrenamiento, alojamiento, inferencia y volumen de uso en el costo total de propiedad. El dominio jurídico y sus tarifas no son parámetros locales.
+ER  - 
+
+TY  - JOUR
+AU  - Lee, J.
+AU  - Ji, Y.
+AU  - Ostwald, M.
+PY  - 2026
+TI  - Automatic compliance checking in the architecture, engineering and construction industry: A systematic review
+JO  - Automation in Construction
+SP  - 106859
+DO  - 10.1016/j.autcon.2026.106859
+UR  - https://doi.org/10.1016/j.autcon.2026.106859
+N1  - Revisión sistemática útil para arquitectura híbrida, trazabilidad y revalidación; no es una evaluación de inversión.
+ER  - 
+
+TY  - JOUR
+AU  - Brynjolfsson, Erik
+AU  - Li, Danielle
+AU  - Raymond, Lindsey R.
+PY  - 2025
+TI  - Generative AI at Work
+JO  - The Quarterly Journal of Economics
+VL  - 140
+IS  - 2
+SP  - 889
+EP  - 942
+DO  - 10.1093/qje/qjae044
+UR  - https://doi.org/10.1093/qje/qjae044
+N1  - Evidencia de despliegue real: los efectos de IA varían por trabajador y tarea. No transferir la magnitud de productividad a revisión documental.
+ER  - 
+
+TY  - JOUR
+AU  - Dell'Acqua, Fabrizio
+PY  - 2026
+TI  - Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality
+JO  - Organization Science
+UR  - https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/
+N1  - Registro conservador: verificar la lista completa de autores, volumen, páginas y DOI antes de citar en el manuscrito final. Se usa solo como evidencia contextual de desempeño dependiente de la tarea.
+ER  - 
+
+TY  - JOUR
+AU  - Sharp, Michael
+AU  - Dadfarnia, Mehdi
+AU  - Sprock, Timothy A.
+AU  - Thomas, Douglas
+PY  - 2021
+TI  - Procedural Guide for System-Level Impact Evaluation of Industrial Artificial Intelligence-Driven Technologies: Application to Risk-Based Investment Analysis for Condition Monitoring Systems in Manufacturing
+JO  - Journal of Manufacturing Science and Engineering
+VL  - 144
+IS  - 7
+DO  - 10.1115/1.4053155
+UR  - https://doi.org/10.1115/1.4053155
+N1  - Aporta evaluación de inversión basada en riesgo; su ámbito manufacturero limita la transferencia directa.
+ER  - 
+
+TY  - JOUR
+AU  - Ouda, Enaam
+AU  - Haggag, Mahmoud
+PY  - 2025
+TI  - Cost-benefit analysis of automating modular construction manufacturing for affordable housing
+JO  - Frontiers in Built Environment
+VL  - 11
+SP  - 1713686
+DO  - 10.3389/fbuil.2025.1713686
+UR  - https://doi.org/10.3389/fbuil.2025.1713686
+N1  - Referencia de estructura para flujo incremental, recuperación y sensibilidad; costos de automatización física no son comparables con software documental.
+ER  - 
+
+TY  - THES
+AU  - Cajusol Yovera, Segundo Amado
+AU  - Chuquilin Condor, Maria Maricely
+PY  - 2024
+TI  - Digitalización documentaria y reducción de gastos de una municipalidad de Amazonas, Perú 2024
+PB  - Universidad Cesar Vallejo
+M3  - Tesis de grado
+UR  - https://hdl.handle.net/20.500.12692/159495
+Y2  - 2026/09/10
+N1  - Antecedente nacional de digitalización documental y gastos; verificar el texto completo antes de trasladar resultados.
+ER  - 
+
+TY  - THES
+AU  - Jara Cruzado, Brenda Maria
+AU  - Jara Cruzado, Luis Gregorio
+PY  - 2025
+TI  - Análisis comparativo de la eficiencia de los sistemas de gestión documental virtual y físico en una superintendencia del Perú del 2021 al 2022
+PB  - Universidad Autonoma del Peru
+M3  - Trabajo de investigación de maestría
+UR  - https://hdl.handle.net/20.500.13067/3846
+Y2  - 2026/09/10
+N1  - Aporta comparación con registros documentales de 24 meses; no estudia IA ni consultoría privada.
+ER  - 
+
+TY  - THES
+AU  - Bermudez Tamayo, Carlo Franchescoli
+PY  - 2025
+TI  - Implementación de un piloto de validación y registro para la automatización en los gastos de una empresa del sector comercial y servicios
+PB  - Universidad Nacional Mayor de San Marcos
+M3  - Trabajo de suficiencia profesional
+UR  - https://hdl.handle.net/20.500.12672/25650
+Y2  - 2026/09/10
+N1  - Antecedente nacional próximo: validación PDF/XML, reglas y revisión humana. No es una evaluación económico-financiera de expedientes técnicos.
+ER  - 
+
+TY  - THES
+AU  - Venero Rondon, Andrea Gabriela
+PY  - 2023
+TI  - Optimización del trámite documentario de expedientes basado en Lean Office para una municipalidad distrital, Arequipa, 2022
+PB  - Universidad Catolica de Santa Maria
+M3  - Tesis de pregrado
+UR  - https://hdl.handle.net/20.500.12920/13190
+Y2  - 2026/09/10
+N1  - Relaciona diagnóstico de proceso, tiempo, reproceso y evaluación costo-beneficio. No usa IA ni corresponde al mismo ámbito organizacional.
+ER  - 
+
+TY  - THES
+AU  - Alcantara Lopez, Jhon Edson
+PY  - 2021
+TI  - Sistema web en el proceso de gestión documental de expedientes técnicos en la Subgerencia de Estudios Definitivos de la Municipalidad Distrital de Morales
+PB  - Universidad Cesar Vallejo
+M3  - Tesis de pregrado
+UR  - https://hdl.handle.net/20.500.12692/83242
+Y2  - 2026/09/10
+N1  - Antecedente nacional cercano al objeto documental; no incluye una evaluación económico-financiera de IA.
+ER  - 
+
+TY  - RPRT
+AU  - Instituto Nacional de Estadistica e Informatica
+PY  - 2026
+TI  - Peru: Comportamiento de los indicadores del mercado laboral a nivel nacional y en 27 ciudades. Primer trimestre 2026
+PB  - Instituto Nacional de Estadistica e Informatica
+UR  - https://www.inei.gob.pe/media/MenuRecursivo/boletines/empleo-nacional-i-trimestre-2026.pdf
+Y2  - 2026/10/12
+N1  - Fuente de contexto: reporta la tasa de empleo informal de la ciudad de Puno. No permite inferir prácticas laborales de una consultora específica.
+ER  - 
+
+TY  - THES
+AU  - Loyola Sosa, Kevin Argelis
+AU  - Ozejo Lapa, Luis Antonio
+PY  - 2024
+TI  - Análisis y evaluación del costo-beneficio del desarrollo de un proyecto de vivienda multifamiliar con certificación EDGE bajo la Ordenanza Municipal N°595-MSS de promoción de la construcción de edificios sostenibles en el distrito de Santiago de Surco
+PB  - Pontificia Universidad Católica del Perú
+M3  - Tesis de licenciatura en Ingeniería Civil
+UR  - http://hdl.handle.net/20.500.12404/27127
+Y2  - 2026/10/12
+N1  - Antecedente nacional metodológico y sectorial. Compara un proyecto sostenible con un escenario convencional y emplea flujo de caja, VAN y TIR. No estudia IA, expedientes técnicos ni una consultora de Puno, por lo que sus resultados no son parámetros transferibles.
+ER  - 

@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.25cm]{geometry}
+\usepackage{amsmath,booktabs,longtable,array,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\renewcommand{\arraystretch}{1.16}
+\newcommand{\pendiente}[1]{\textit{[Pendiente: #1]}}
+
+\title{\textbf{Viabilidad económico-financiera de la adopción de un sistema híbrido de inteligencia artificial para la trazabilidad documental en una consultora de Puno, 2026}}
+\author{Proyecto candidato para Ingeniería Económica\\Autor/a: \pendiente{datos administrativos}\\Director/a: \pendiente{docente adscrito a sublínea UNA}}
+\date{28 de septiembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\fcolorbox{gray}{gray!10}{\parbox{0.91\linewidth}{\textbf{Estado: borrador de exploración.} Este documento sigue la estructura del Formato 1 de proyecto de tesis de la UNA Puno. No equivale a un proyecto inscrito ni declara ahorro, rentabilidad o viabilidad observada. La ejecución requiere autorización escrita, muestra minimizada y costos agregados autorizados.}}
+\end{center}
+
+\textbf{Línea temática propuesta (no oficial):} economía de la innovación, transformación digital y productividad empresarial.\\
+\textbf{Sublínea oficial UNA:} \pendiente{confirmar con el asesor, la Escuela Profesional y SIGIU antes de registrar en PILAR}.
+
+\section*{Resumen del proyecto}
+La revisión de componentes documentales de expedientes técnicos requiere contrastar presencia, versión, identificadores y referencias entre archivos. Una arquitectura híbrida puede automatizar verificaciones objetivas mediante reglas determinísticas y asistir la recuperación de evidencia mediante inteligencia artificial (IA), pero el especialista conserva la decisión técnica, normativa y legal. El objetivo es evaluar la viabilidad económico-financiera de adoptar esa arquitectura en una consultora de Puno. El estudio será aplicado, cuantitativo, evaluativo y de caso único. Un piloto pareado comparará la revisión manual, una alternativa de reglas y la alternativa híbrida sobre los mismos casos autorizados. Registrará tiempo, hallazgos aceptados, falsos positivos y falsos negativos. Con costos agregados de preparación, implementación, operación, mantenimiento y revisión humana, se construirán flujos incrementales bajo escenarios de volumen documental. Se estimarán costo total de propiedad, beneficio neto, relación beneficio/costo, periodo de recuperación y, si la empresa valida tasa de descuento y horizonte, VAN y TIR. La investigación no transferirá resultados de antecedentes externos ni usará contenido confidencial fuera del entorno autorizado.
+
+\textbf{Palabras clave:} inteligencia artificial; trazabilidad documental; viabilidad económica; expedientes técnicos; costo-beneficio.
+
+\section*{Justificación}
+La consultora necesita una base cuantitativa para decidir si conviene adoptar una solución que combine reglas explícitas con IA para revisar un componente documental. Actualmente no se ha autorizado una línea base de casos, tiempos, costos ni volumen anual; por ello, ninguna afirmación de ahorro o rentabilidad resulta válida antes del piloto.
+
+La propuesta aporta a Ingeniería Económica porque transforma el desempeño técnico en insumos de una decisión de inversión. El tiempo validado puede valorarse con un costo-hora agregado; el retrabajo solo se incluirá cuando se documente su causa y duración; y el costo de errores se modelará mediante escenarios. La IA no se evaluará por novedad, sino por su costo total de propiedad, desempeño comprobado y volumen mínimo de equilibrio.
+
+\section*{Antecedentes}
+\textbf{Internacionales.} Dzhusupova \cite{dzhusupova2023} presenta el antecedente más próximo: un caso en una empresa EPC que emplea aprendizaje profundo para identificar errores en diagramas de ingeniería, incorpora análisis costo-beneficio y discute escalamiento. Su contexto no se extrapola, pero respalda comparar horas de ingeniería y costos de una solución asistida.
+
+Kuijper \cite{kuijper2026} diseñó un prototipo de trazabilidad entre requisitos contractuales y evidencia en documentos del contratista mediante LLM, marcado RASE, lógica descriptiva y un grafo de conocimiento. Sus métricas de clasificación y su evaluación con expertos orientan el componente técnico. El estudio reconoce que no midió una línea base manual precisa, por lo que sus ahorros no se transfieren.
+
+Samtani y colaboradores \cite{samtani2025} comparan costo y desempeño de modelos de clasificación de texto legal en escenarios de uso bajo y alto. Su aporte es exigir costos de anotación, entrenamiento, alojamiento e inferencia dentro del modelo económico. La revisión de Lee, Ji y Ostwald \cite{lee2026} documenta la evolución de comprobación automática desde reglas hacia soluciones semánticas e IA, y respalda trazabilidad y revalidación. Dzhusupova y Kuijper son antecedentes directos por cercanía; los demás aportan método o arquitectura.
+
+La evidencia sobre trabajo asistido por IA exige cautela. Brynjolfsson, Li y Raymond \cite{brynjolfsson2025} miden productividad en un despliegue empresarial real, mientras Dell'Acqua y colaboradores \cite{dellacqua2026} muestran que el desempeño depende de la tarea y puede deteriorarse fuera de la frontera de capacidad de la IA. Ambos respaldan medir desempeño en el flujo real y mantener validación humana.
+
+\textbf{Nacionales.} Bermúdez Tamayo \cite{bermudez2025} desarrolla un piloto peruano de validación de PDF/XML con revisión humana, cercano a la lógica documental. Jara Cruzado y Jara Cruzado \cite{jara2025} comparan eficiencia de gestión documental virtual y física con registros de 24 meses. Venero Rondón \cite{venero2023} vincula demora, reproceso y evaluación costo-beneficio en un trámite documentario. Estos estudios no demuestran viabilidad para la consultora, pero aportan indicadores, comparación de procesos y contexto peruano.
+
+La colección de Ingeniería Económica de la UNA Puno revisada no mostró una tesis reciente inequívocamente idéntica que combine IA, revisión de expedientes técnicos y viabilidad de inversión. El hallazgo se usa para calibrar pertinencia, no para afirmar novedad absoluta. La ficha de búsqueda y sus enlaces verificables se conserva en `01\_exploracion-tema/02\_antecedentes/2026-09-10-economia-validacion-documental.md`.
+
+\section*{Hipótesis}
+\textbf{Hipótesis general.} Bajo los escenarios autorizados de volumen, costo-hora, desempeño y supervisión humana, la adopción del sistema híbrido será económicamente viable cuando el valor presente de los beneficios atribuibles a horas de revisión y retrabajo documentado evitados supere el costo total de implementación, operación y mantenimiento.
+
+La hipótesis es condicional. No presupone que la condición se cumpla ni asigna a la IA una reducción de costos antes de medirla.
+
+\section*{Objetivo general}
+Evaluar la viabilidad económico-financiera de la adopción de un sistema híbrido de inteligencia artificial para la trazabilidad documental en una consultora de Puno, 2026.
+
+\section*{Objetivos específicos}
+\begin{enumerate}[leftmargin=*,itemsep=0.35em]
+  \item Delimitar el componente documental, las reglas objetivas, las fuentes normativas y el protocolo de datos autorizado.
+  \item Comparar tiempo, hallazgos aceptados y errores de la revisión manual, determinística e híbrida en casos pareados.
+  \item Estimar costos agregados de preparación, implementación, operación, mantenimiento y revisión humana residual.
+  \item Calcular beneficio neto, relación beneficio/costo, periodo de recuperación y, bajo condiciones validadas, VAN y TIR.
+  \item Analizar sensibilidad ante volumen, costo-hora, desempeño técnico y costo de supervisión.
+\end{enumerate}
+
+\section*{Metodología}
+\textbf{Tipo y diseño.} Investigación aplicada, cuantitativa, evaluativa y prospectiva, con estudio de caso único. El piloto seguirá un diseño pareado: el mismo caso se revisará manualmente, con reglas determinísticas y con la alternativa híbrida; se alternará el orden de revisión para reducir aprendizaje y fatiga.
+
+\textbf{Unidad de análisis, población y muestra.} La unidad será un caso de validación documental, entendido como el conjunto mínimo autorizado de archivos y metadatos de un componente de expediente. La población se definirá con la autorización. Se prevé una muestra intencional de 20--40 casos con verdad de referencia de un especialista; con menor cobertura, se declarará piloto exploratorio.
+
+\textbf{Intervención.} El sistema aplicará 15--30 reglas determinísticas versionadas para presencia, duplicidad, nomenclatura, formato, versión, código y referencia cruzada. La IA solo asistirá extracción, clasificación, recuperación de evidencia y redacción de observaciones con fuente. El reporte será un insumo para el especialista, quien aceptará, corregirá o descartará cada hallazgo.
+
+\begin{longtable}{p{0.23\linewidth}p{0.29\linewidth}p{0.36\linewidth}}
+\toprule
+\textbf{Dimensión} & \textbf{Indicadores} & \textbf{Fuente y tratamiento}\\
+\midrule
+\endhead
+Desempeño técnico & Minutos por caso, precisión, recall, F1, falsos positivos, falsos negativos y hallazgos aceptados. & Registro pareado y verdad de referencia especialista. Se reportará por caso y por regla.\\
+Costo de proceso & Costo-hora agregado, horas de revisión y retrabajo documentado. & Datos agregados o bandas autorizadas. No se registrarán salarios ni datos personales.\\
+Inversión y operación & Preparación, formalización de reglas, capacitación, infraestructura, API/licencias, soporte y mantenimiento. & Inventario de recursos con periodo, cantidad, fuente y supuesto explícito.\\
+Viabilidad & Costo total de propiedad, beneficio neto, B/C, recuperación, VAN, TIR y punto de equilibrio. & Escenarios conservador, base y favorable. VAN/TIR solo con tasa y horizonte validados.\\
+\bottomrule
+\end{longtable}
+
+Para el periodo $t$, el beneficio atribuible se calculará como:
+\[
+B_t=(H_{m,t}-H_{a,t})c_h+(H_{rm,t}-H_{ra,t})c_h,
+\]
+donde $H_m$ y $H_a$ son horas de revisión manual y asistida; $H_{rm}$ y $H_{ra}$, horas de retrabajo; y $c_h$, costo-hora agregado. Con inversión inicial $C_i$, costo operativo $C_{o,t}$ y mantenimiento $C_{m,t}$, el flujo neto será $F_t=B_t-C_{o,t}-C_{m,t}$. Se calculará:
+\[
+B/C=\frac{\sum_{t=1}^{n}B_t/(1+r)^t}{C_i+\sum_{t=1}^{n}(C_{o,t}+C_{m,t})/(1+r)^t},
+\qquad VAN=-C_i+\sum_{t=1}^{n}\frac{F_t}{(1+r)^t}.
+\]
+La TIR solo se calculará con flujos convencionales. Para los tiempos pareados se reportarán descriptivos, diferencia media o mediana e intervalo de confianza; la prueba inferencial dependerá de distribución y tamaño muestral. El análisis de sensibilidad variará volumen anual, costo-hora, tiempo validado, costo de IA y supervisión humana.
+
+\section*{Uso de resultados y contribuciones}
+La consultora podrá usar el modelo para continuar, rediseñar o descartar la adopción. La investigación entregará una matriz versionada de reglas, un protocolo de evaluación, registros agregados reproducibles y un modelo de escenarios. La contribución científica será integrar trazabilidad, desempeño técnico y viabilidad económica sin convertir la IA en decisor autónomo.
+
+\section*{Impactos esperados}
+\textbf{Ciencia y tecnología:} evidencia de un caso documentado sobre IA híbrida y trazabilidad. \textbf{Económico:} una decisión de inversión sustentada en costos y beneficios observables o escenarios explícitos. \textbf{Social:} apoyo al trabajo experto, sin sustituir la responsabilidad profesional. \textbf{Ambiental:} posible disminución de reprocesos y duplicación documental, solo si el piloto lo demuestra.
+
+\section*{Recursos necesarios}
+\begin{center}
+\begin{tabular}{p{0.54\linewidth}p{0.34\linewidth}}
+\toprule
+\textbf{Recurso} & \textbf{Condición de uso}\\
+\midrule
+Tesista, especialista documental y responsable de datos & Roles, consentimiento y autorización definidos.\\
+Casos documentales y metadatos & Acceso mínimo, de solo lectura y dentro del entorno autorizado.\\
+Equipo, software e infraestructura & Inventario y costo agregado o banda autorizada.\\
+Normativa y reglas versionadas & Fuente, fecha de vigencia y responsable de validación.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Localización del proyecto}
+Puno, Perú. El piloto se ejecutará en el entorno controlado de la empresa consultora, sin transferir documentos confidenciales a servicios externos no autorizados.
+
+\section*{Cronograma de actividades}
+\begin{center}
+\begin{tabular}{p{0.52\linewidth}ccc}
+\toprule
+\textbf{Actividad} & \textbf{T1} & \textbf{T2} & \textbf{T3}\\
+\midrule
+Autorización, protocolo y delimitación & X & & \\
+Reglas, muestra y verdad de referencia & X & X & \\
+Piloto pareado y registro de costos & & X & \\
+Escenarios, sensibilidad e informe & & & X\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Presupuesto}
+\begin{center}
+\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{tabular}{p{0.32\linewidth}p{0.14\linewidth}p{0.18\linewidth}p{0.14\linewidth}p{0.14\linewidth}}
+\toprule
+\textbf{Rubro} & \textbf{Unidad} & \textbf{Costo unitario} & \textbf{Cantidad} & \textbf{Total}\\
+\midrule
+Preparación y formalización de reglas & Hora/servicio & \pendiente{cotización} & \pendiente{} & \pendiente{}\\
+Infraestructura, API o licencia & Mes/servicio & \pendiente{cotización} & \pendiente{} & \pendiente{}\\
+Validación especialista y capacitación & Hora & \pendiente{banda} & \pendiente{} & \pendiente{}\\
+Mantenimiento y actualización & Mes & \pendiente{cotización} & \pendiente{} & \pendiente{}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+No se incorporan montos sin cotización, banda autorizada o fuente verificable. El presupuesto definitivo se completará antes del registro formal.
+
+\begin{thebibliography}{99}
+\bibitem{bermudez2025} Bermúdez Tamayo, C. F. (2025). \textit{Implementación de un piloto de validación y registro para la automatización en los gastos de una empresa del sector comercial y servicios}. Universidad Nacional Mayor de San Marcos. \url{https://hdl.handle.net/20.500.12672/25650}
+\bibitem{brynjolfsson2025} Brynjolfsson, E., Li, D. y Raymond, L. (2025). Generative AI at Work. \textit{The Quarterly Journal of Economics}, 140(2), 889--942. \url{https://doi.org/10.1093/qje/qjae044}
+\bibitem{dellacqua2026} Dell'Acqua, F. et al. (2026). Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality. \textit{Organization Science}, articles in advance. Versión institucional disponible en \url{https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/}
+\bibitem{dzhusupova2023} Dzhusupova, R. et al. (2023). Using artificial intelligence to find design errors in the engineering drawings. \textit{Journal of Software: Evolution and Process}, e2543. \url{https://doi.org/10.1002/smr.2543}
+\bibitem{jara2025} Jara Cruzado, B. M. y Jara Cruzado, L. G. (2025). \textit{Análisis comparativo de la eficiencia de los sistemas de gestión documental virtual y físico en una superintendencia del Perú del 2021 al 2022}. Universidad Autónoma del Perú. \url{https://hdl.handle.net/20.500.13067/3846}
+\bibitem{kuijper2026} Kuijper, T. (2026). \textit{AI-assisted requirement traceability in Systems Engineering: Automating relationships between contractual process requirements and contractor documents}. TU Delft, informe público de tesis de maestría.
+\bibitem{lee2026} Lee, J. H., Ji, S. Y. y Ostwald, M. J. (2026). Automated compliance checking across the building lifecycle: Systematic and semantic review integrating PRISMA and deep search. \textit{Automation in Construction}, 185, 106859. \url{https://doi.org/10.1016/j.autcon.2026.106859}
+\bibitem{ouda2025} Ouda, E. y Haggag, M. (2025). Cost-benefit analysis of automating modular construction manufacturing for affordable housing. \textit{Frontiers in Built Environment}, 11, 1713686. \url{https://doi.org/10.3389/fbuil.2025.1713686}
+\bibitem{samtani2025} Samtani, S. et al. (2025). Cost-benefit analysis of deploying shallow, deep learning and generative models for legal text classification. \textit{Artificial Intelligence and Law}. \url{https://doi.org/10.1007/s10506-025-09484-4}
+\bibitem{venero2023} Venero Rondón, A. G. (2023). \textit{Optimización del trámite documentario de expedientes basado en Lean Office para una municipalidad distrital, Arequipa, 2022}. Universidad Católica de Santa María. \url{https://hdl.handle.net/20.500.12920/13190}
+\end{thebibliography}
+
+\end{document}

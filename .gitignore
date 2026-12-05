@@ -1,0 +1,26 @@
+# Archivos generados por LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Productos de compilación y documentos temporales
+03_proyecto/output/*
+04_borrador/output/*
+00_gestion/perfiles/output/*
+!03_proyecto/output/.gitkeep
+!04_borrador/output/.gitkeep
+!00_gestion/perfiles/output/.gitkeep
+~$*
+
+# Artefactos de construcción y temporales (no se versionan)
+.codex_build/
+tmp/
+node_modules/
