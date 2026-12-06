@@ -114,19 +114,17 @@ Para observaciones con valores positivos ($Y > 0$, $L > 0$, $S > 0$), la transfo
 
 $$\ln(Y) = a + \alpha \ln(L) + \beta \ln(S) + \delta \, IA + \mu + \varepsilon$$
 
-donde $a = \ln(A)$ recoge la productividad base y $\mu$ representa efectos de revisor cuando sean identificables.
+donde $a = \ln(A)$ recoge la productividad base y los demás términos se definen como:
 
-| Símbolo | Descripción en el modelo |
-|---|---|
-| $Y$ | Producto validado: número de comprobaciones correctas aceptadas frente a referencia experta. |
-| $L$ | Factor trabajo: horas efectivas de revisión por sesión. |
-| $S$ | Escala documental del lote: número de comprobaciones elegibles definidas previamente. |
-| $IA$ | Condición tecnológica asignada ($0$ = revisión manual; $1$ = revisión asistida con inteligencia artificial generativa). |
-| $\alpha$ | Elasticidad condicional del producto respecto a las horas efectivas: $E_L = (\partial Y / \partial L)(L / Y) = \alpha$. |
-| $\beta$ | Elasticidad condicional del producto respecto a la escala documental del lote. |
-| $\delta$ | Desplazamiento proporcional condicional asociado a la condición asistida ($100[\exp(\delta) - 1]$ %). |
-| $\mu$ | Efecto específico de revisor (solo si es identificable). |
-| $\varepsilon$ | Término de perturbación aleatoria. |
+- $Y$: Producto validado: número de comprobaciones correctas aceptadas frente a referencia experta.
+- $L$: Factor trabajo: horas efectivas de revisión por sesión.
+- $S$: Escala documental del lote: número de comprobaciones elegibles definidas previamente.
+- $IA$: Condición tecnológica asignada ($0$ = revisión manual; $1$ = revisión asistida con inteligencia artificial generativa).
+- $\alpha$: Elasticidad condicional del producto respecto a las horas efectivas: $E_L = (\partial Y / \partial L)(L / Y) = \alpha$.
+- $\beta$: Elasticidad condicional del producto respecto a la escala documental del lote.
+- $\delta$: Desplazamiento proporcional condicional asociado a la condición asistida ($100[\exp(\delta) - 1]\,\%$).
+- $\mu$: Efecto específico de revisor (solo si es identificable).
+- $\varepsilon$: Término de perturbación aleatoria.
 
 Bajo esta especificación, la productividad marginal del trabajo es $PMg_L = \alpha (Y / L)$, por lo que $0 < \alpha < 1$ implica producto marginal positivo y decreciente de $L$. No obstante, dado que $S$ no es un factor de capital sino una característica previa del lote, no se deducirán rendimientos a escala globales ni elasticidades de capital sin variación independiente de equipos. Asimismo, si el alcance del lote determina cuándo termina la revisión o si la asistencia tecnológica altera $L$, las horas resultan potencialmente endógenas; por ello, el coeficiente $\alpha$ tendrá lectura asociativa y el efecto total de la tecnología se evaluará principalmente mediante la comparación entre condiciones asignadas. Los lotes con $Y = 0$ no se excluirán silenciosamente del análisis descriptivo ni de la comparación principal.
 
@@ -145,14 +143,6 @@ El indicador de costo medio unitario o costo por comprobación correcta aceptada
 $$CMe = \frac{C}{Y}, \quad \text{para } Y > 0$$
 
 Una mejora en la productividad laboral no garantiza automáticamente un menor costo unitario si se incrementan en mayor proporción los costos digitales o de verificación (O’Connell et al., 2025). Esta comparación constituye un indicador de costo-efectividad condicionado a calidad y disponibilidad de datos autorizados, y no equivale a estimar una función de costos dual ni a demostrar minimización óptima de costos.
-
-### Relación del marco teórico con los objetivos específicos
-
-| Objetivo específico | Fundamento teórico aplicado |
-|---|---|
-| 1. Estimar la relación de horas efectivas y escala documental con el producto validado. | Función de producción de corto plazo, especificación Cobb-Douglas linealizada, elasticidad de producción y productividad marginal. |
-| 2. Evaluar la diferencia de producto condicionado, productividad laboral y calidad entre modalidades. | Productividad media del trabajo ($Y/L$), cambio tecnológico asignado y evaluación conjunta de calidad y detección de discrepancias. |
-| 3. Determinar y comparar el costo observado por comprobación válida aceptada entre modalidades. | Teoría de costos de corto plazo ($CT$, $CMe = C/Y$) y análisis de costo-efectividad condicionado a calidad. |
 
 ---
 
