@@ -10,7 +10,7 @@ Lectura de los PDF descargados el 29 de octubre de 2026. Los números de página
 
 **Modelo y estrategia:** parte explícitamente de una Cobb-Douglas aumentada, donde producto depende de capital, trabajo, materiales y un término de adopción o intensidad de IA (p. 4). Usa balance por entropía e instrumentos —distancia a centros de innovación digital y búsquedas regionales— mediante mínimos cuadrados en dos etapas y método generalizado de momentos (p. 5). La interpretación causal depende de que los instrumentos sean relevantes y cumplan exclusión; aplicar IV no garantiza por sí mismo tales supuestos.
 
-**Hallazgos:** el resumen reporta mayores ventas y valor agregado estimados entre adoptantes comparables, con diferencias según intensidad (p. 1). Son estimaciones en empresas españolas y sus magnitudes no deben introducirse como ahorro o efecto esperado del piloto local.
+**Hallazgos:** el resumen reporta que las empresas adoptantes presentan entre 53 % y 55 % mayores ventas y 48 % mayor valor agregado que no adoptantes comparables; una mayor intensidad de uso eleva la prima a 74 %–76 % en ventas y hasta 67 % en valor agregado, con un crecimiento anual de ventas 9 %–13 % más rápido (p. 1). Son estimaciones en empresas españolas y sus magnitudes no deben introducirse como ahorro o efecto esperado del piloto local.
 
 **Aporte y límites:** es el antecedente más directo encontrado para la ecuación Cobb-Douglas aumentada con IA. En el perfil puede sustentar la forma funcional, pero no copiar sus instrumentos ni su estrategia de 62.525 empresas para un único proceso con pocos revisores. Debe comprobarse si cada insumo varía y evitar condicionar mecánicamente en variables afectadas por el tratamiento.
 
@@ -46,6 +46,6 @@ Lectura de los PDF descargados el 29 de octubre de 2026. Los números de página
 
 **Método y variables:** ecuaciones de ingresos, controles de características individuales y sector, y corrección de selección de Heckman. El índice mide exposición potencial de tareas ocupacionales, no uso individual observado de IA (pp. 32 y 42). La tesis reconoce limitaciones del instrumento Bartik como estrategia complementaria (p. 14).
 
-**Resultado:** el resumen informa una asociación positiva en el segmento formal estudiado y diferencias por educación, edad y otras características (p. 5). La selección de muestra y endogeneidad residual restringen una lectura causal fuerte; exposición potencial no equivale a una intervención efectiva.
+**Resultado:** el resumen informa una asociación positiva entre exposición a la IA generativa y mayores remuneraciones en el segmento formal asalariado (controlando por educación, experiencia y sector), concentrada en trabajadores con educación superior, empresas medianas y grandes, y edades de 25 a 54 años (sin efecto significativo en jóvenes de 15 a 24 años), además de un efecto relativamente mayor en mujeres que en hombres (p. 5). La selección de muestra y endogeneidad residual restringen una lectura causal fuerte; exposición potencial no equivale a una intervención efectiva.
 
 **Aporte y límite:** precedente nacional de investigación en Economía sobre IA y trabajo que apoya estudiar heterogeneidad y selección. Su resultado es remuneración, no producción documental, y sus microdatos nacionales no sustituyen el piloto de la consultora.
