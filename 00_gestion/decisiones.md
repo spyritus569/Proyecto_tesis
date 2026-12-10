@@ -2,6 +2,7 @@
 
 | Fecha | Decisión | Razón | Impacto / seguimiento |
 |---|---|---|---|
+| 2026-12-10 | Preparar un artículo FIE para revisión docente con datos expresamente simulados y escenarios reproducibles, siguiendo como referencia visual el artículo de Sabino Mamani-Choque. | El usuario solicitó ensayar el artículo antes de contar con datos reales. | El material queda en `01_exploracion-tema/05_informes/articulo-fie-simulacion/`; no constituye elección del perfil, resultados observados ni validación de hipótesis. La asignación inferencial definitiva y la no inferioridad siguen pendientes. |
 | 2026-09-02 | Usar esta estructura de carpetas como base inicial. | Separar gestión, evidencia, redacción y entregables. | Revisar y ajustar cuando se defina el tema. |
 | 2026-09-02 | Priorizar tres líneas de exploración: analítica de contrataciones públicas, predicción de defectos de software y optimización CVRP. | Combinan fuentes abiertas verificadas, bajo costo, validación objetiva y extensión económica natural. | No constituye la elección final; validar con piloto y antecedentes recientes. |
 | 2026-09-02 | Separar la exploración de tema de la futura tesis en una carpeta propia. | Los candidatos, antecedentes y datos disponibles son evidencia provisional y no deben confundirse con el proyecto final. | `01_exploracion-tema/` concentra la selección; BibTeX se mantiene en `03_proyecto/` hasta que exista tema elegido. |
