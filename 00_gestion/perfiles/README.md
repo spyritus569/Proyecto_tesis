@@ -10,7 +10,7 @@ Nombre de archivo sugerido: `perfil-<slug-del-tema>.md`, copiando `_plantilla-pe
 |---|---|---|---|---|
 | perfil-validador-documental-dhyrium.md | Ingeniería de Sistemas | elegido | 33-validador-documental-dhyrium.md | 2026-10-15 |
 | perfil-evaluacion-economica-validacion-documental-dhyrium.md | Ingeniería Económica | en desarrollo | 33-validador-documental-dhyrium.md | 2026-10-05 |
-| perfil-ia-productividad-revision-documental-dhyrium.md | Ingeniería Económica | en exploración | 35-ia-productividad-revision-documental-dhyrium.md | 2026-10-12 |
+| perfil-ia-productividad-revision-documental-dhyrium.md | Ingeniería Económica | en exploración | 35-ia-productividad-revision-documental-dhyrium.md | 2026-12-10 (proyecto FIE de arquitectura en `01_exploracion-tema/05_informes/`) |
 
 Estados posibles: `en exploración` (aún sin piloto ni antecedentes suficientes) · `en desarrollo` (piloto o antecedentes en curso) · `elegido` (registrado en decisiones.md, migrado a `03_proyecto/`) · `descartado` (razón en decisiones.md, archivo conservado o movido a `99_archivo/`).
 
