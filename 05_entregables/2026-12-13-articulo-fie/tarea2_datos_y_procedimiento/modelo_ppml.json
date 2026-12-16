@@ -1,0 +1,10 @@
+{
+  "rango": 16,
+  "columnas": 16,
+  "alpha": 0.7132557446530023,
+  "se_alpha": 0.048737077054761296,
+  "delta": 0.36175317531983064,
+  "se_delta": 0.039206283043322104,
+  "iteraciones": 5,
+  "convergio": true
+}
